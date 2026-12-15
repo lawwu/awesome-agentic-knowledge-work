@@ -20,6 +20,10 @@ I considered organizing things by category but thought a timeline organization w
 
 ## Timeline
 
+### December 2026
+
+- [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) - Open CC BY 4.0 clinical knowledge-work pack with 5 installable `SKILL.md` skills (medical Q&A with red-flag escalation, SI/mg-dL lab interpretation, WHO Asia-Pacific BMI/TDEE/GLP-1 nutrition, maternal/cardio wellness, and 8-language SEA navigation), a 15-language directory (961 A-Z topics), and a zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`) exposing 37 stateless clinical calculators. *(2026-12-14)*
+
 ### April 2026
 
 - [Claude Design (Anthropic Labs)](https://www.anthropic.com/news/claude-design-anthropic-labs) - Figma-like collaborative design tool powered by Claude Opus 4.7. Build designs, prototypes, slides, and one-pagers through conversation, refine with inline edits and custom controls, then hand off directly to Claude Code for implementation. Available to Pro, Max, Team, and Enterprise subscribers. *(2026-04-17)*
