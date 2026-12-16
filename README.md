@@ -20,6 +20,10 @@ I considered organizing things by category but thought a timeline organization w
 
 ## Timeline
 
+### December 2026
+
+- [Orkas v2026.12.11](https://github.com/Orkas-AI/Orkas/releases/tag/v2026.12.11) - Local-first desktop app for coordinating agent work across project files. In the documented OfficeWorker workflow, a team can turn a selected workbook and supporting documents into an editable office report, then continue with the same project context.
+
 ### April 2026
 
 - [Claude Design (Anthropic Labs)](https://www.anthropic.com/news/claude-design-anthropic-labs) - Figma-like collaborative design tool powered by Claude Opus 4.7. Build designs, prototypes, slides, and one-pagers through conversation, refine with inline edits and custom controls, then hand off directly to Claude Code for implementation. Available to Pro, Max, Team, and Enterprise subscribers. *(2026-04-17)*
